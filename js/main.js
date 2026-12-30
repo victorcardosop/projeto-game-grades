@@ -62,7 +62,8 @@ function gamesCreated() {
     createGame('https://static-cdn.jtvnw.net/ttv-boxart/18893_IGDB-188x250.jpg',"Metal Gear Solid 4: Guns of the Patriots (2008)",'ps3','PS3','9.4','stealth') +    
     createGame('https://static-cdn.jtvnw.net/ttv-boxart/1221049070_IGDB-188x250.jpg',"Pac-Man World Re-Pac (1999/2022)",'ps4','PS4/PS5/Switch','9.4','platform') +
     createGame('https://static-cdn.jtvnw.net/ttv-boxart/369590_IGDB-188x250.jpg',"Super Mario 3D World (2013)",'wiiU','NWU','9.4','platform') +
-    createGame('https://static-cdn.jtvnw.net/ttv-boxart/1446426412-188x250.jpg',"Super Mario 3D World + Bowser's Fury (2013/2021)",'switch','Switch','9.4','platform') +   
+    createGame('https://static-cdn.jtvnw.net/ttv-boxart/1446426412-188x250.jpg',"Super Mario 3D World + Bowser's Fury (2013/2021)",'switch','Switch','9.4','platform') +
+    createGame('https://static-cdn.jtvnw.net/ttv-boxart/1736572793_IGDB-188x250.jpg',"Castlevania: Belmont's Curse (2026)",'ps5','PS5/Switch','9.3','metroidvania') +
     createGame('https://static-cdn.jtvnw.net/ttv-boxart/6369_IGDB-188x250.jpg','God of War (2018)','ps4','PS4','9.3','adventure') +
     createGame('https://static-cdn.jtvnw.net/ttv-boxart/24208_IGDB-188x250.jpg',"Metal Gear Rising: Revengeance (2013)",'pc','PC','9.3','action') +   
     createGame('https://static-cdn.jtvnw.net/ttv-boxart/14805_IGDB-188x250.jpg','Metal Gear Solid (1998)','ps1','PS1','9.3','stealth') +
@@ -151,6 +152,7 @@ function gamesCreated() {
     createGame('https://static-cdn.jtvnw.net/ttv-boxart/511537_IGDB-188x250.jpg',"Raccoo Venture (2023)",'ps4','PS4/PS5','8','platform indie') +
     createGame('https://static-cdn.jtvnw.net/ttv-boxart/26821_IGDB-188x250.jpg',"VVVVVV (2010)",'pc','PC','8','platform indie') +
     createGame('https://static-cdn.jtvnw.net/ttv-boxart/15593_IGDB-188x250.jpg',"Warzone 2100 (1999/2004)",'pc','PC','8','strategy') +
+    createGame('https://static-cdn.jtvnw.net/ttv-boxart/1161519497_IGDB-188x250.jpg',"Mario vs Donkey Kong (2024)",'switch','Switch','7.9','strategy') +
     createGame('https://static-cdn.jtvnw.net/ttv-boxart/7534_IGDB-188x250.jpg',"New Super Mario Bros. (2006)",'nds','NDS','7.9','platform') +
     createGame('https://static-cdn.jtvnw.net/ttv-boxart/13220_IGDB-188x250.jpg',"Pac-Man Fever (2002)",'ps2','PS2/NGC','7.9','party') +
     createGame('https://static-cdn.jtvnw.net/ttv-boxart/506274_IGDB-188x250.jpg',"Assassin's Creed Odyssey (2018)",'ps4','PS4','7.8','adventure') +
